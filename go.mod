@@ -2,7 +2,7 @@ module github.com/RoboCup-SSL/ssl-vision-client
 
 go 1.25.0
 
-toolchain go1.27.3
+toolchain go1.27.5
 
 require (
 	github.com/RoboCup-SSL/ssl-go-tools v1.12.0
